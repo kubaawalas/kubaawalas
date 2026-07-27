@@ -1,4 +1,4 @@
-# Hi there 👋 I'm Kuba
+#👋I'm Kuba
 
 🎓 Computer Science Student
 
